@@ -41,7 +41,8 @@ export default defineConfig({
 
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Documentation', link: '/docs' }
+      { text: 'Documentation', link: '/docs' },
+      { text: 'Stats', link: 'https://stats.axolotl-pm.org' }
     ],
 
     sidebar: [

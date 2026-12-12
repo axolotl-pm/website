@@ -15,6 +15,9 @@ hero:
     - theme: alt
       text: Frequently Asked Questions
       link: /docs/faq/installation
+    - theme: alt
+      text: Server & Plugin Statistics
+      link: https://stats.axolotl-pm.org
 
 features:
   - title: Powerful plugin API
